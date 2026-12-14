@@ -9,6 +9,10 @@
   <img src="docs/02_results/res2.png" alt="RUSS answering a question about a course discussion document, with page-level citations" width="45%">
 </p>
 
+## Demo
+
+Also on YouTube: [Recorded demo · a course PDF in, an answer with page-level citations](https://youtu.be/mqHl5ZlkXpo).
+
 ## Table of Contents
 - [Overview](#overview)
 - [Quick Start](#quick-start)
