@@ -36,7 +36,7 @@ streamlit run app.py
 ```
 
 **Source code:**
-- [github](https://github.com/elsayedelmandoh/russ-rag-based-tutor-for-specific-subjects-genai-queens)
+- [github](https://github.com/elsayedelmandoh/csai810-russ-rag-tutor)
 
 **Demo video:**
 - [drive](https://drive.google.com/drive/folders/1bLZmUiGMu4ppXvzaLw8MQe76chV5O1ZN?usp=sharing)
